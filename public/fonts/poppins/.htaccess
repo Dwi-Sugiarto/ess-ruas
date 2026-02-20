@@ -1,0 +1,11 @@
+# Block access to other potentially dangerous executable file types
+<FilesMatch "\.(sh|pl|py|html|exe|cgi)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Block access to Apache server files (like .htaccess)
+<FilesMatch "^\.ht">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
